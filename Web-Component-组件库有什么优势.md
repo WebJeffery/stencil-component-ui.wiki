@@ -1,6 +1,4 @@
 
-# Web Component 组件库有什么优势
-
 ## 前言
 
 前端目前比较主流的框架有 react，vuejs，angular 等。 我们通常去搭建组件库的时候都是基于某一种框架去搭建，比如 `ant-design` 是基于 `react` 搭建的UI组件库，而 `element-plus` 则是基于 `vuejs` 搭建的组件库。
